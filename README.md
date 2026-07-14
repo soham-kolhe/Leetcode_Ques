@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0217-contains-duplicate) |
+| [0704-binary-search](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
 | ------- |
@@ -50,4 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
