@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0344-reverse-string) |
+| [0680-valid-palindrome-ii](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0680-valid-palindrome-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0387-first-unique-character-in-a-string) |
+| [0680-valid-palindrome-ii](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0680-valid-palindrome-ii) |
 ## Queue
 |  |
 | ------- |
@@ -65,4 +67,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Greedy
+|  |
+| ------- |
+| [0680-valid-palindrome-ii](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0680-valid-palindrome-ii) |
 <!---LeetCode Topics End-->
