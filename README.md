@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0189-rotate-array) |
+| [0326-power-of-three](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0326-power-of-three) |
 ## Hash Table
 |  |
 | ------- |
@@ -102,4 +103,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0169-majority-element) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
