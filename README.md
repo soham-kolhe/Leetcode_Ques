@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0189-rotate-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0283-move-zeroes) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0704-binary-search) |
 ## Dynamic Programming
 |  |
@@ -138,4 +140,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0021-merge-two-sorted-lists) |
+## Sliding Window
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0209-minimum-size-subarray-sum) |
+## Prefix Sum
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
