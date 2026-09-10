@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0704-binary-search) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0242-valid-anagram) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Math
 |  |
 | ------- |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0704-binary-search) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -94,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0680-valid-palindrome-ii) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Trie
 |  |
 | ------- |
@@ -147,8 +151,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0219-contains-duplicate-ii) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0209-minimum-size-subarray-sum) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1838-frequency-of-the-most-frequent-element) |
 <!---LeetCode Topics End-->
