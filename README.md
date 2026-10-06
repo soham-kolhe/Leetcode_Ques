@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0283-move-zeroes) |
+| [0414-third-maximum-number](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0414-third-maximum-number) |
 | [0704-binary-search](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0704-binary-search) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Two Pointers
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0242-valid-anagram) |
+| [0414-third-maximum-number](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0414-third-maximum-number) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Math
 |  |
