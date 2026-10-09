@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0414-third-maximum-number) |
+| [0560-subarray-sum-equals-k](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0704-binary-search) |
 | [0918-maximum-sum-circular-subarray](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0918-maximum-sum-circular-subarray) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0387-first-unique-character-in-a-string) |
+| [0560-subarray-sum-equals-k](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0560-subarray-sum-equals-k) |
 ## String
 |  |
 | ------- |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0209-minimum-size-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0560-subarray-sum-equals-k) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Monotonic Queue
 |  |
