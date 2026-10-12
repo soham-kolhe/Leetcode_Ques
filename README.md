@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0066-plus-one) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0004-median-of-two-sorted-arrays) |
 | [0209-minimum-size-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0704-binary-search) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0004-median-of-two-sorted-arrays) |
 | [0169-majority-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0169-majority-element) |
 | [0918-maximum-sum-circular-subarray](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0918-maximum-sum-circular-subarray) |
 ## Recursion
