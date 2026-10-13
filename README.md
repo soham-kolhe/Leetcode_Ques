@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0414-third-maximum-number) |
 | [0560-subarray-sum-equals-k](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0724-find-pivot-index) |
 | [0918-maximum-sum-circular-subarray](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0918-maximum-sum-circular-subarray) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1913-maximum-product-difference-between-two-pairs) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0209-minimum-size-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0560-subarray-sum-equals-k) |
+| [0724-find-pivot-index](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0724-find-pivot-index) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Monotonic Queue
 |  |
