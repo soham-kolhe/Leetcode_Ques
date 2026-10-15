@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0287-find-the-duplicate-number) |
 | [0414-third-maximum-number](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0414-third-maximum-number) |
 | [0560-subarray-sum-equals-k](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0704-binary-search) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0680-valid-palindrome-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0004-median-of-two-sorted-arrays) |
 | [0209-minimum-size-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0209-minimum-size-subarray-sum) |
+| [0287-find-the-duplicate-number](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0704-binary-search) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Dynamic Programming
@@ -122,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0067-add-binary) |
+| [0287-find-the-duplicate-number](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0287-find-the-duplicate-number) |
 ## Simulation
 |  |
 | ------- |
@@ -186,4 +190,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1913-maximum-product-difference-between-two-pairs) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
