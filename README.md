@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0347-top-k-frequent-elements) |
 | [0414-third-maximum-number](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0414-third-maximum-number) |
+| [0523-continuous-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0724-find-pivot-index) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0189-rotate-array) |
 | [0326-power-of-three](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0326-power-of-three) |
+| [0523-continuous-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0523-continuous-subarray-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0387-first-unique-character-in-a-string) |
+| [0523-continuous-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0560-subarray-sum-equals-k) |
 ## String
 |  |
@@ -188,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0209-minimum-size-subarray-sum) |
+| [0523-continuous-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0724-find-pivot-index) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -203,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0287-find-the-duplicate-number) |
+| [0523-continuous-subarray-sum](https://github.com/soham-kolhe/Leetcode_Ques/tree/master/0523-continuous-subarray-sum) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
